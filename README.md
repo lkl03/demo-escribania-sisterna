@@ -1,2 +1,7 @@
-# demo-escribania-sisterna
-Demo web para Escribanía Sisterna — diseñada por eterlab.
+# Escribanía Sisterna
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
